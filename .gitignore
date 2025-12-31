@@ -1,0 +1,101 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datos y logs
+data/
+*.log
+logs/
+
+# Configuraciones
+.env
+config.ini
+secrets.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+"@ | Out-File .gitignore -Encoding UTF8
+
+# 6. Crear README.md profesional
+@"
+# Trading Algorítmico 2026 🚀
+
+**Estudiante:** Rodolfo Rodríguez  
+**Mentor:** DeepSeek AI  
+**Fecha inicio:** 6 de Enero 2026  
+**Duración:** 12 semanas  
+
+## 📊 Descripción
+Curso completo de trading algorítmico utilizando Python, IBKR Paper Trading, y estrategias cuantitativas.
+
+## 🛠️ Tecnologías
+- Python 3.13
+- yFinance, pandas, numpy
+- Interactive Brokers API
+- Flask para dashboards
+- Machine Learning para trading
+
+## 📁 Estructura del Proyecto
+
+\`\`\`
+trading-algorithmico-2026/
+├── brokers/           # Conexión a brokers (IBKR, simulador)
+├── strategies/        # Estrategias de trading
+├── data/             # Datos históricos y en tiempo real
+├── utils/            # Utilidades y helpers
+├── dashboard/        # Dashboard web (Flask)
+├── tests/            # Tests unitarios
+├── requirements.txt  # Dependencias
+└── README.md         # Esta documentación
+\`\`\`
+
+## 🎯 Objetivos 2026
+1. Bot de trading automatizado funcionando
+2. Dashboard profesional en tiempo real
+3. Paper trading consistentemente positivo
+4. Estrategias probadas con backtesting
+5. Transición controlada a trading real
+
+## 📅 Calendario del Curso
+- Semana 1-4: Fundamentos y estrategias básicas
+- Semana 5-8: Automatización y machine learning
+- Semana 9-12: Trading real controlado y optimización
+
+## 🔗 Contacto
+- GitHub: [rrodriguezjemio-del](https://github.com/rrodriguezjemio-del)
+- Email: [tu email]
+
+## 📄 Licencia
+Este proyecto es para fines educativos.
+"@ | Out-File README.md -Encoding UTF8

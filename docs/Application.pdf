@@ -1,0 +1,31 @@
+<script type="text/javascript">
+            $(document).ready(function() {
+                $("button#back").remove();
+                $("button#continue").remove();
+                $("div#autoSubmitDiv").remove();
+                $("section#emailVerificationBar").remove();
+                $("section#confirmMobileNumberBar").remove();
+                window.scrollTo(0, 0);
+            });
+        </script>
+
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="alert alert-danger mt-20">
+                        <p>
+                            Lo sentimos, pero se ha cerrado su sesión a causa de un problema en nuestro servidor, o bien se ha cerrado automáticamente por inactividad.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                    <div class="col">
+                        <div class="text-center">
+                            <a class="btn btn-primary" type="button" id="logoutButton" href="javascript:void(0);" onclick="logout();">
+                                Iniciar sesión&nbsp;&nbsp;<span aria-hidden="true" class="fas fa-sign-in-alt"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
